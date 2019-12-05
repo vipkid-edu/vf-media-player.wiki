@@ -125,4 +125,4 @@ player.on('PlayerMediaInfoParsed', (e) => {
 | 5xxxx      | hold exception value     |
 | 00000      | unknow exception         |
 
-See the specific error code at :[exception error code description](https://github.com/vipkid-edu/vf-media-player/wiki/Error
+See the specific error code at :[exception error code description](https://github.com/vipkid-edu/vf-media-player/wiki/Error)
