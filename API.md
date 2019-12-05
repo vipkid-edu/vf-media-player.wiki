@@ -6,8 +6,8 @@
 | buffered          | TimeRange | (read only) player's Buffered range                          |
 | currentTime       | number    | player's current playing time                                |
 | duration          | number    | player's Total content playing time                          |
-| muted             | boolean   | whether the player is muted                                  |
 | poster            | string    | player's cover picture                                       |
+| muted             | boolean   | whether the player is muted                                  |
 | volume            | number    | player's volume, value range: 0 ~ 1                          |
 | controls          | boolean   | whether to display the H5 default control interface          |
 | playbackRate      | number    | player's playback rate, value range: 0 ~ 255                 |
