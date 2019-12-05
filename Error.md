@@ -2,13 +2,13 @@
 
 | error code | code description                     |
 |------------|--------------------------------------|
-| 10001      | core init expection                  |
-| 10002      | core operation expection             |
-| 10003      | MP4 module expection                 |
-| 10004      | HLS module expection                 |
-| 10005      | M3U8 module expection                |
-| 10006      | MSE module expection                 |
-| 10007      | the task of download expection       |
-| 10008      | stream parse expection               |
-| 20003      | the params of download tas expection |
-| 00000      | unknow expection                     |
+| 10001      | core init exception                  |
+| 10002      | core operation exception             |
+| 10003      | MP4 module exception                 |
+| 10004      | HLS module exception                 |
+| 10005      | M3U8 module exception                |
+| 10006      | MSE module exception                 |
+| 10007      | the task of download exception       |
+| 10008      | stream parse exception               |
+| 20003      | the params of download task exception |
+| 00000      | un-know exception                     |
