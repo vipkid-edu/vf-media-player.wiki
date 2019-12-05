@@ -125,4 +125,4 @@ player.on('PlayerMediaInfoParsed', (e) => {
 | 5xxxx  | 模块运行异常 |
 | 00000  | 为未知异常   |
 
-具体错误码详见[异常错误码说明]()
+具体错误码详见[异常错误码说明](https://github.com/vipkid-edu/vf-media-player/wiki/Error-%E5%BC%82%E5%B8%B8%E9%94%99%E8%AF%AF%E7%A0%81%E8%AF%B4%E6%98%8E)
