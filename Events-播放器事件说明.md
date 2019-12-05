@@ -78,7 +78,7 @@ player.on('PlayerMediaEvent', (e) => {
 | width         | 视频宽度     |
 | height        | 视频高度     |
 | audioCodec    | 音频格式     |
-| audioDuration | 视频高度     |
+| audioDuration | 视频总长度     |
 | channelCount  | 音频轨道时长 |
 | sampleRate    | 音频通道数量 |
 | videoCodec    | 视频格式     |
