@@ -5,7 +5,7 @@
 | container                      | 无                      | HTMLElement   | player容器                               |
 | id                             | 无                      | string        | playerID                                 |
 | src                            | 无                      | string/object | 视频链接地址, 详见 字段说明              |
-| classList                      | [.vkd-player .vkd-fill] | string[]      | 需要添加到video标签上的CSS类名           |
+| classList                      | 无                      | string[]      | 需要添加到video标签上的CSS类名           |
 | definition                     | 'Auto'                  | string        | 初始化分辨率, 单视频链接情况下该字段无效 |
 | controls                       | false                   | boolean       | 开启player系统默认控制界面               |
 | autoplay                       | false                   | boolean       | 开启自动播放                             |
