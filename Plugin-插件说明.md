@@ -1,10 +1,9 @@
 ## 插件开发说明
 
 ```javascript
-//插件类
+//自定义插件类
 class YOUR_PLUGIN{
-    // 插件开发规范, 详情请参考文档 plugin 说明页
-    // on + mediaEvent名称可触发对应钩子
+    // on + mediaEvent名称可添加对应事件的钩子 当H5媒体事件触发时会触发响应的钩子函数
     // 例如;
     onplay(){
         //..
@@ -15,15 +14,15 @@ class YOUR_PLUGIN{
     }
     ...
 
-    // MP4视频头文件解析完毕钩子
+    // MP4视频头文件解析完毕钩子函数
     onMediaInfoParsed(){
         
     }
     ...
 }
 
-//注册插件
-let yourPlugin = new YOUR_PLUGIN(...)
-myPlayer.registerPlugin(yourPlugin);
+//注册插件, 注册函数中传入自定义插件类的实例
+let yourPluginInstance = new YOUR_PLUGIN(...)
+myPlayer.registerPlugin(yourPluginInstance);
 
 ```
