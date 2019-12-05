@@ -78,9 +78,9 @@ player.on('PlayerMediaEvent', (e) => {
 | width         | 视频宽度     |
 | height        | 视频高度     |
 | audioCodec    | 音频格式     |
-| audioDuration | 视频总长度     |
-| channelCount  | 音频轨道时长 |
-| sampleRate    | 音频通道数量 |
+| audioDuration | 音频轨道长度     |
+| channelCount  | 音频通道数量 |
+| sampleRate    | 音频采样率 |
 | videoCodec    | 视频格式     |
 | videoDuration | 视频轨道时长 |
 | pixelRatio    | 视频像素比   |
@@ -119,10 +119,10 @@ player.on('PlayerMediaInfoParsed', (e) => {
 | 错误码 | 错误描述     |
 |--------|--------------|
 | 1xxxx  | 模块运行异常 |
-| 2xxxx  | 模块运行异常 |
-| 3xxxx  | 模块运行异常 |
-| 4xxxx  | 模块运行异常 |
-| 5xxxx  | 模块运行异常 |
-| 00000  | 为未知异常   |
+| 2xxxx  | 保留异常 |
+| 3xxxx  | 保留异常 |
+| 4xxxx  | 保留异常 |
+| 5xxxx  | 保留异常 |
+| 00000  | 未知异常   |
 
 具体错误码详见[异常错误码说明](https://github.com/vipkid-edu/vf-media-player/wiki/Error-%E5%BC%82%E5%B8%B8%E9%94%99%E8%AF%AF%E7%A0%81%E8%AF%B4%E6%98%8E)
