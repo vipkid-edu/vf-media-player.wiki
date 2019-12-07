@@ -10,7 +10,7 @@
 | poster            | string    | 封面图片                             |
 | volume            | number    | 音量 0 ~ 1.0                         |
 | controls          | boolean   | 是否显示H5默认控制界面               |
-| playbackRate      | number    | 播放速度 0~255                       |
+| playbackRate      | number    | 播放速度 0~16                       |
 | loop              | boolean   | 是否循环播放                         |
 | preload           | boolean   | 是否预加载                           |
 | autoplay          | boolean   | 是否自动播放                         |
