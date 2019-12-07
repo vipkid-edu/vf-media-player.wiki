@@ -3,7 +3,7 @@
 #### 属性
 | 名称              | 类型      | 描述                                 |
 |-------------------|-----------|--------------------------------------|
-| buffered          | TimeRange | (只读属性)已缓冲范围                 |
+| buffered          | TimeRange | (只读)已缓冲范围                 |
 | currentTime       | number    | 播放器当前播放时间                   |
 | duration          | number    | 播放内容总时长                       |
 | muted             | boolean   | 静音                                 |
