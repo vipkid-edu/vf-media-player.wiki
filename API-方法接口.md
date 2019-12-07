@@ -14,8 +14,7 @@
 | loop              | boolean   | 是否循环播放                         |
 | preload           | boolean   | 是否预加载                           |
 | autoplay          | boolean   | 是否自动播放                         |
-| autoplay          | boolean   | 是否自动播放                         |
-| srcList           | Array     | 当前可用分辨率                       |
+| resolutions       | Array     | 当前可用分辨率                       |
 | mediaPlayerState  | string    | 当前播放器状态, 见下方播放器状态说明 |
 | mediaPlayerConfig | object    | 当前播放器配置项                     |
 
@@ -37,6 +36,6 @@
 | dispose          | 无                 | 销毁播放器                                                  |
 
 #### 方法说明:
-- changeDefinition 切换当前视频分辨率, 该方法在只传入一个链接的模式下无效并会在控制台输出警告, 其取值范围为,['Auto', '240P', '480P', '720P', '1080P','4K'], 如果对应分辨率的视频链接不存在, 则切换清晰度失败.
+- changeResolution 切换当前视频分辨率, 该方法在只传入一个链接的模式下无效并会在控制台输出警告, 其取值范围为,['Auto', '240P', '480P', '720P', '1080P','4K'], 如果对应分辨率的视频链接不存在, 则切换清晰度失败.
 
 - registerPlugin 注册插件, 传入参数为按照规则开发的插件类实例, 注册后可以在该插件实例中触发相应的钩子以便于开发者制作额外的功能, 插件开发规则详见: [plugin 插件](https://github.com/vipkid-edu/vf-media-player/blob/master/doc/plugin.md)
