@@ -14,7 +14,7 @@
 | loop              | boolean   | 是否循环播放                         |
 | preload           | boolean   | 是否预加载                           |
 | autoplay          | boolean   | 是否自动播放                         |
-| resolutions       | Array     | 当前可用分辨率                       |
+| resolutions       | Array     | (只读)当前可用分辨率列表                      |
 | mediaPlayerState  | string    | 当前播放器状态, 见下方播放器状态说明 |
 | mediaPlayerConfig | object    | 当前播放器配置项                     |
 
