@@ -9,18 +9,18 @@ npm install vf-media-player --save
 ## 使用
 ```javascript
 //script标签直接引入
-<link rel="stylesheet" href="./style/VKDVideoSDK.css"/>
 <script src='yourPath/VFMediaPlayer.js'></script>
 
 //或者通过module方式
-import 'vf-media-player/dist/VFMediaPlayer.css'
 import VFMediaPlayer from 'vf-media-player';
 
 ```
 
 ## 初始化
 ```javascript
-let myPlayer = new VFMediaPlayer(videoContainer, {
+let videoContainer = document.getElementById('YOUR_CONTAINER_ID');
+let myPlayer = new VFMediaPlayer({
+        container: videoContainer
         id: YOUR_ID,
         src: YOUR_URL,
         definition: '480P',
@@ -35,7 +35,6 @@ let myPlayer = new VFMediaPlayer(videoContainer, {
 
 myPlayer.on('PlayerMediaEvent', MEDIA_EVENT_HANDLER);
 myPlayer.on('playerError', PLAYER_ERROR_HANDLER);
-myPlayer.init();
 ```
 
 ## 插件注册
