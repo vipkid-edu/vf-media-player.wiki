@@ -21,7 +21,6 @@ import VFMediaPlayer from 'vf-media-player';
 let videoContainer = document.getElementById('YOUR_CONTAINER_ID');
 let myPlayer = new VFMediaPlayer({
         container: videoContainer
-        id: YOUR_ID,
         src: YOUR_URL,
         definition: '480P',
         controls: false,
@@ -32,6 +31,8 @@ let myPlayer = new VFMediaPlayer({
         isShowLog: true,
         ...
 });
+
+myPlayer.playerId = 'myPlayer';
 
 myPlayer.on('PlayerMediaEvent', MEDIA_EVENT_HANDLER);
 myPlayer.on('playerError', PLAYER_ERROR_HANDLER);
