@@ -3,6 +3,7 @@
 #### Properties
 | name              | type      | description                                                  |
 |-------------------|-----------|--------------------------------------------------------------|
+| playerId          | string    | current player id, if not set at initialization, a UUID will be automatically generated|
 | buffered          | TimeRange | (read only) player's Buffered range                          |
 | currentTime       | number    | player's current playing time                                |
 | duration          | number    | player's Total content playing time                          |
