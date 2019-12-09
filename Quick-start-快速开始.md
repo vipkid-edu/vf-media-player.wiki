@@ -33,6 +33,8 @@ let myPlayer = new VFMediaPlayer({
         ...
 });
 
+myPlayer.playerId = 'myPlayer';
+
 myPlayer.on('PlayerMediaEvent', MEDIA_EVENT_HANDLER);
 myPlayer.on('playerError', PLAYER_ERROR_HANDLER);
 ```
