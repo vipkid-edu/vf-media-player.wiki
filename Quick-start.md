@@ -9,21 +9,21 @@ npm install vf-media-player --save
 ## Use
 ```javascript
 //by script tag:
-<link rel="stylesheet" href="yourPath/VKDVideoSDK.css"/>
 <script src='yourPath/VFMediaPlayer.js'></script>
 
-//or import as a moudle, remember import .css file 
-import 'vf-media-player/dist/VFMediaPlayer.css'
+//or import as a moudle
 import VFMediaPlayer from 'vf-media-player';
 
 ```
 
 ## Initialization
 ```javascript
-let myPlayer = new VFMediaPlayer(videoContainer, {
+let videoContainer = document.getElementById('YOUR_CONTAINER_ID');
+let myPlayer = new VFMediaPlayer({
+        container: videoContainer
         id: YOUR_ID,
         src: YOUR_URL,
-        definition: 'Auto',
+        definition: '480P',
         controls: false,
         autoplay: false,
         muted: false,
@@ -35,7 +35,6 @@ let myPlayer = new VFMediaPlayer(videoContainer, {
 
 myPlayer.on('PlayerMediaEvent', MEDIA_EVENT_HANDLER);
 myPlayer.on('playerError', PLAYER_ERROR_HANDLER);
-myPlayer.init();
 ```
 
 ## Plugin registration
