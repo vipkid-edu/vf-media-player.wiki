@@ -5,6 +5,8 @@
 | container                     | -             | HTMLElement   | video container                                                                                       |
 | id                            | -             | string        | the id of player                                                                                      |
 | src                           | -             | string/object | video link address, see Field description                                                             |
+| playerWidth                   | -             | string        | video tag width, support '%' and 'px'                                                                 |
+| playerHeight                  | -             | string        | video tag height, support '%' and 'px'                                                                |
 | classList                     | -             | string[]      | css class name to add to the video tag                                                                |
 | definition                    | 'Auto'        | string        | initial resolution, invalid when  single link                                                         |
 | controls                      | false         | boolean       | whether the player to display default control interface                                               |
