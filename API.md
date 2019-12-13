@@ -40,4 +40,4 @@
 - changeResolution: switch the current video resolution, this method does not work in the mode where only one link is passed in and will output a warning in the console, params value range: ['Auto', '240P', '480P', '720P', '1080P','4K']. If the video link of the corresponding resolution does not exist, switching the resolution fails.
 
 - registerPlugin: plugin registration, the incoming parameters are instances of the plugin class developed in accordance with the rules, 
-after registration, you can trigger the corresponding hook in the plugin instance to facilitate developers to make additional features, See plugin development rules for details: [plugin description](https://github.com/vipkid-edu/vf-media-player/blob/master/doc/plugin.md)
+after registration, you can trigger the corresponding hook in the plugin instance to facilitate developers to make additional features, See plugin development rules for details: [plugin description](https://github.com/vipkid-edu/vf-media-player/wiki/Plugin)
