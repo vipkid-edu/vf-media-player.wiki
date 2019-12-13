@@ -23,14 +23,15 @@
 | networkSpeedChangeReflectTime | 5000ms        | number        | (generally does not need to be set) preset time when network speed changes triggert switch resolution |
 
 ## Field description
-- playerAppendMinBufferLengthMap: minimum buffer length when appending a buffer to sourceBuffer, generally does not need to be set:
+- src: when the type of src is string, the player is set to single video link mode, the switch resolution function is invalid at this time;
+ when the type of src is object, the switch resolution function is valid, object need to conform to the following key-value form:
 ```js
-{
-        '240P': 1048576 * 0.25,
-        '360P': 1048576 * 0.5,
-        '480P': 1048576 * 0.75,
-        '720P': 1048576,
-        '1080P': 1048576 * 1.5,
-        '4K': 1048576 * 3,
-}
+    src: {
+        '240P': VIDEO_240P_URL,
+        '360P': VIDEO_360P_URL,
+        '480P': VIDEO_480P_URL,
+        '720P': VIDEO_720P_URL,
+        '1080P': VIDEO_1080P_URL,
+        '4K': VIDEO_4K_URL
+    };
 ```
